@@ -1,6 +1,6 @@
 {
   "version": 28,
-  "players": 8485,
+  "players": 8486,
   "teamRows": 167152,
   "teamGames": 225965,
   "playerOpponentRows": 3052273,
@@ -17,5 +17,5 @@
       "groups": 1672
     }
   ],
-  "compressedBytes": 12872738
+  "compressedBytes": 12870428
 }
