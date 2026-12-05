@@ -1,6 +1,6 @@
 {
   "version": 28,
-  "builtAt": 1796403384233,
+  "builtAt": 1796490497936,
   "historyStart": 2000,
   "historyEnd": 2026,
   "players": 8486,
@@ -58,7 +58,7 @@
       4627
     ]
   ],
-  "compressedBytes": 3438284,
+  "compressedBytes": 3438279,
   "internationalMatchesExact": 836,
   "internationalAppearancesExact": 28331,
   "internationalYears": [
