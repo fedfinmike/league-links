@@ -1,10 +1,10 @@
 {
   "version": 28,
-  "builtAt": 1796952567898,
+  "builtAt": 1797038866498,
   "historyStart": 2000,
   "historyEnd": 2026,
-  "players": 8486,
-  "links": 202761,
+  "players": 8485,
+  "links": 202750,
   "playerAppearances": 225965,
   "competitions": [
     "International",
@@ -58,7 +58,7 @@
       4627
     ]
   ],
-  "compressedBytes": 3438441,
+  "compressedBytes": 3438384,
   "internationalMatchesExact": 836,
   "internationalAppearancesExact": 28331,
   "internationalYears": [
@@ -122,6 +122,6 @@
   "internationalParseGaps": 60,
   "internationalIdentity": {
     "canonical": 935,
-    "synthetic": 5381
+    "synthetic": 5380
   }
 }
